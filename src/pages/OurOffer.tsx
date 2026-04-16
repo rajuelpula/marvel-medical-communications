@@ -11,7 +11,7 @@ import FAQ from '../components/sections/FAQ';
 const tiers: PricingTier[] = [
   {
     name: "Tidy-Up",
-    price: "€15",
+    price: "$15",
     unit: "/ slide",
     goal: "Quick brand alignment for existing decks.",
     features: [
@@ -24,7 +24,7 @@ const tiers: PricingTier[] = [
   },
   {
     name: "Standard",
-    price: "€25",
+    price: "$25",
     unit: "/ slide",
     goal: "Professional presentation with visual aids.",
     features: [
@@ -37,7 +37,7 @@ const tiers: PricingTier[] = [
   },
   {
     name: "Advanced",
-    price: "€45",
+    price: "$45",
     unit: "/ slide",
     goal: "High-impact scientific communication.",
     features: [
@@ -87,7 +87,7 @@ export default function OurOffer() {
               transition={{ delay: 0.1 }}
               className="text-xl text-slate-600 leading-relaxed mb-10"
             >
-              Whether you need a quick brand alignment or a fully custom interactive masterpiece, we have a plan that fits your project. Starting at just €15 per slide.
+              Whether you need a quick brand alignment or a fully custom interactive masterpiece, we have a plan that fits your project. Starting at just $15 per slide.
             </motion.p>
             
             {/* Toggle */}

@@ -28,7 +28,7 @@ export default function Hero() {
             </span>
             <span className="inline-flex items-center rounded-full border border-emerald-600/20 bg-emerald-600/10 px-4 py-1.5 text-sm font-medium text-emerald-700">
               <CheckCircle2 className="mr-2 h-4 w-4 text-emerald-600" />
-              Pricing starts at €15 per slide
+              Pricing starts at $15 per slide
             </span>
           </motion.div>
           

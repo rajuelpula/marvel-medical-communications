@@ -104,8 +104,8 @@ export default function PriceCalculator() {
           
           <div className="mb-8">
             <div className="flex items-end gap-2 mb-2">
-              <span className="text-5xl font-bold text-white">€{finalPrice.toLocaleString()}</span>
-              <span className="text-slate-400 mb-1">EUR</span>
+              <span className="text-5xl font-bold text-white">${finalPrice.toLocaleString()}</span>
+              <span className="text-slate-400 mb-1">USD</span>
             </div>
             {isPrepaid && (
               <motion.div 
@@ -113,7 +113,7 @@ export default function PriceCalculator() {
                 animate={{ opacity: 1, height: 'auto' }}
                 className="text-emerald-400 text-sm font-medium"
               >
-                Includes 15% discount (Save €{discount.toLocaleString()})
+                Includes 15% discount (Save ${discount.toLocaleString()})
               </motion.div>
             )}
           </div>
@@ -129,7 +129,7 @@ export default function PriceCalculator() {
             </li>
             <li className="flex justify-between">
               <span>Rate:</span>
-              <span className="font-medium text-white">€{currentTier.pricePerSlide} / slide</span>
+              <span className="font-medium text-white">${currentTier.pricePerSlide} / slide</span>
             </li>
           </ul>
 

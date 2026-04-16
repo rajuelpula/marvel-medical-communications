@@ -1,5 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Button, buttonVariants } from './components/ui/button';
@@ -62,10 +62,10 @@ function Navbar() {
               <span className="text-xl font-bold tracking-tight text-foreground">Marvel Medical Communications</span>
             </Link>
           </div>
-          <div className="hidden md:block">
-            <div className="ml-10 flex items-baseline space-x-8">
+          <div className="hidden lg:block">
+            <div className="ml-4 xl:ml-10 flex items-baseline space-x-4 xl:space-x-8">
               <Link to="/" className={`text-sm font-medium transition-colors ${isActive('/') ? 'text-primary' : 'text-foreground/80 hover:text-primary'}`}>Home</Link>
-              
+
               <div className="relative group" onMouseEnter={() => setIsSolutionsHovered(true)} onMouseLeave={() => setIsSolutionsHovered(false)}>
                 <Link to="/solutions" className={`flex items-center gap-1 text-sm font-medium transition-colors py-2 ${isSolutionsActive ? 'text-primary' : 'text-foreground/80 hover:text-primary'}`}>
                   Solutions <ChevronDown className={`h-4 w-4 transition-transform ${showSolutionsDropdown ? 'rotate-180' : ''}`} />
@@ -100,12 +100,12 @@ function Navbar() {
               <Link to="/contact" className={`text-sm font-medium transition-colors ${isActive('/contact') ? 'text-primary' : 'text-foreground/80 hover:text-primary'}`}>Contact</Link>
             </div>
           </div>
-          <div className="hidden md:block">
+          <div className="hidden lg:block shrink-0 ml-4">
             <Link to="/contact" className={buttonVariants({ className: "rounded-full px-6 font-medium" })}>
               Book A Free Consultation
             </Link>
           </div>
-          <div className="-mr-2 flex md:hidden">
+          <div className="-mr-2 flex lg:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="inline-flex items-center justify-center rounded-md p-2 text-foreground hover:bg-accent hover:text-accent-foreground focus:outline-none"
@@ -123,7 +123,7 @@ function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden border-t border-border bg-background"
+            className="lg:hidden border-t border-border bg-background"
           >
             <div className="space-y-1 px-4 pb-3 pt-2 sm:px-3">
               <Link to="/" className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-accent hover:text-accent-foreground">Home</Link>
