@@ -55,7 +55,7 @@ export default function Contact() {
                 </motion.a>
                 
                 <motion.a 
-                  href="tel:+442081333251"
+                  href="tel:+916304217036"
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.3 }}
@@ -66,7 +66,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-slate-900 mb-1">Let's do a quick call.</h3>
-                    <p className="text-slate-500 group-hover:text-emerald-600 transition-colors">+44-20-8133-3251</p>
+                    <p className="text-slate-500 group-hover:text-emerald-600 transition-colors">+91 6304217036</p>
                   </div>
                 </motion.a>
 

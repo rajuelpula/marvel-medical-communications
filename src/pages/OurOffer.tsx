@@ -71,7 +71,7 @@ export default function OurOffer() {
     <div className="flex flex-col w-full bg-slate-50">
       {/* Pricing Strategy Hero */}
       <section className="relative pt-24 pb-16 lg:pt-32 lg:pb-24 overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/medical-abstract/1920/1080?blur=10')] opacity-5 bg-cover bg-center" />
+        <div className="absolute inset-0 bg-[url('/images/premium_medical_abstract.png')] opacity-5 bg-cover bg-center" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <motion.h1 
@@ -177,7 +177,7 @@ export default function OurOffer() {
 
       {/* Final CTA Section */}
       <section className="py-24 bg-slate-900 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/medical-abstract/1920/1080?blur=10')] opacity-10 bg-cover bg-center mix-blend-overlay" />
+        <div className="absolute inset-0 bg-[url('/images/premium_medical_abstract.png')] opacity-10 bg-cover bg-center mix-blend-overlay" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center max-w-3xl">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}

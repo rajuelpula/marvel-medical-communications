@@ -7,35 +7,35 @@ const industries = [
     icon: Pill,
     description: "Clear communication of clinical trial data, mode of action, and drug efficacy for healthcare professionals.",
     span: "md:col-span-2 md:row-span-2",
-    image: "https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=800&q=80"
+    image: "/images/pharmaceutical_bg.png"
   },
   {
     title: "Biotechnology",
     icon: Dna,
     description: "Visualizing complex biological processes, genetic research, and innovative therapeutic approaches.",
     span: "md:col-span-1 md:row-span-1",
-    image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80"
+    image: "/images/biotechnology_bg.png"
   },
   {
     title: "Medical Equipment",
     icon: Stethoscope,
     description: "Highlighting device features, surgical techniques, and patient outcomes with precision.",
     span: "md:col-span-1 md:row-span-1",
-    image: "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80"
+    image: "/images/medical_equipment_bg.png"
   },
   {
     title: "Personal Care",
     icon: Sparkles,
     description: "Translating dermatological science and ingredient efficacy into appealing consumer and B2B presentations.",
     span: "md:col-span-1 md:row-span-1",
-    image: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=800&q=80"
+    image: "/images/personal_care_bg.png"
   },
   {
     title: "Animal Health",
     icon: Dog,
     description: "Tailored visual solutions for veterinary pharmaceuticals, nutrition, and care products.",
     span: "md:col-span-1 md:row-span-1",
-    image: "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=80"
+    image: "/images/animal_health_bg.png"
   }
 ];
 
@@ -69,7 +69,7 @@ export default function IndustryFocus() {
               >
                 <img 
                   src={industry.image} 
-                  alt={industry.title}
+                  alt=""
                   referrerPolicy="no-referrer"
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />

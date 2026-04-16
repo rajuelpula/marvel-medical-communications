@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-slate-50 pt-24 pb-32 lg:pt-36 lg:pb-40">
-      <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/medical-abstract/1920/1080?blur=10')] opacity-5 bg-cover bg-center" />
+      <div className="absolute inset-0 bg-[url('/images/premium_medical_abstract.png')] opacity-5 bg-cover bg-center" />
       <div className="absolute inset-0 bg-gradient-to-b from-slate-50/80 via-slate-50 to-slate-50" />
       
       <div className="container relative mx-auto px-4 sm:px-6 lg:px-8">
@@ -60,7 +60,7 @@ export default function Hero() {
             className="flex flex-col sm:flex-row items-center justify-center gap-4"
           >
             <Link 
-              to="/contact"
+              to="/contact?intent=booking"
               className={buttonVariants({ 
                 size: "lg", 
                 className: "w-full sm:w-auto text-base h-14 px-8 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg shadow-emerald-600/25" 
@@ -69,7 +69,7 @@ export default function Hero() {
               Book A Free Consultation <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
             <Link 
-              to="/contact"
+              to="/contact?intent=general"
               className={buttonVariants({ 
                 size: "lg", 
                 variant: "outline", 
@@ -90,7 +90,7 @@ export default function Hero() {
             <div className="inline-flex items-center gap-4 rounded-2xl bg-white p-4 shadow-sm border border-slate-200">
               <div className="flex -space-x-3">
                 {[1, 2, 3, 4].map((i) => (
-                  <img key={i} className="h-10 w-10 rounded-full border-2 border-white object-cover" src={`https://i.pravatar.cc/100?img=${i + 10}`} alt="Client" />
+                  <img key={i} className="h-10 w-10 text-transparent rounded-full border-2 border-white object-cover" src={`https://i.pravatar.cc/100?img=${i + 10}`} alt="" />
                 ))}
                 <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-white bg-slate-100 text-xs font-medium text-slate-600">
                   +

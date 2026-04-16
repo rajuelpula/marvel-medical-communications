@@ -11,7 +11,7 @@ export default function About() {
     <div className="flex flex-col w-full bg-slate-50">
       {/* Hero Section */}
       <section className="relative pt-24 pb-20 lg:pt-32 lg:pb-28 overflow-hidden bg-white">
-        <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/modern-office/1920/1080?blur=5')] opacity-5 bg-cover bg-center" />
+        <div className="absolute inset-0 bg-[url('/images/premium_office_bg.png')] opacity-5 bg-cover bg-center" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-16">
             <motion.h1 
@@ -86,7 +86,7 @@ export default function About() {
 
       {/* Medical Storytelling Methodology */}
       <section className="py-24 bg-slate-900 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/medical-abstract/1920/1080?blur=10')] opacity-10 bg-cover bg-center mix-blend-overlay" />
+        <div className="absolute inset-0 bg-[url('/images/premium_medical_abstract.png')] opacity-10 bg-cover bg-center mix-blend-overlay" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl mx-auto text-center mb-16">
             <motion.h2 

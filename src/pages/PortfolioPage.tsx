@@ -13,7 +13,7 @@ const cases: CaseStudy[] = [
     industry: "Pharmaceutical",
     title: "Strategic Presentation Partnership",
     description: "Focus on pain management and strategic design partnership for global communication.",
-    image: "https://picsum.photos/seed/grunenthal/800/600",
+    image: "/images/grunenthal_bg.png",
     span: "md:col-span-2 md:row-span-2"
   },
   {
@@ -21,7 +21,7 @@ const cases: CaseStudy[] = [
     industry: "Personal Care",
     title: "Global Event Excellence",
     description: "Elevating global event communications for a dermatology leader.",
-    image: "https://picsum.photos/seed/galderma/800/600",
+    image: "/images/galderma_bg.png",
     span: "md:col-span-1 md:row-span-1"
   },
   {
@@ -29,7 +29,7 @@ const cases: CaseStudy[] = [
     industry: "Medical Equipment",
     title: "Tailored Design Support",
     description: "Polished visuals for sterile processing solutions.",
-    image: "https://picsum.photos/seed/mmm/800/600",
+    image: "/images/mmm_group_bg.png",
     span: "md:col-span-1 md:row-span-1"
   },
   {
@@ -37,7 +37,7 @@ const cases: CaseStudy[] = [
     industry: "Personal Care",
     title: "NIVEA Strategy Presentations",
     description: "Expert design for annual results and strategy presentations.",
-    image: "https://picsum.photos/seed/beiersdorf/800/600",
+    image: "/images/beiersdorf_bg.png",
     span: "md:col-span-1 md:row-span-2"
   },
   {
@@ -45,7 +45,7 @@ const cases: CaseStudy[] = [
     industry: "Personal Care",
     title: "Effective Internal Communication",
     description: "Enhancing internal engagement with clear, professional decks.",
-    image: "https://picsum.photos/seed/loreal/800/600",
+    image: "/images/loreal_bg.png",
     span: "md:col-span-2 md:row-span-1"
   },
   {
@@ -53,7 +53,7 @@ const cases: CaseStudy[] = [
     industry: "Medical Equipment",
     title: "Consistent Communication Excellence",
     description: "Long-term partnership for strategic, financial, and sales decks.",
-    image: "https://picsum.photos/seed/accuray/800/600",
+    image: "/images/accuray_bg.png",
     span: "md:col-span-1 md:row-span-1"
   },
   {
@@ -61,7 +61,7 @@ const cases: CaseStudy[] = [
     industry: "Medical Equipment",
     title: "Align. Inspire. Deliver.",
     description: "Support for ABP 2024 internal events and strategic transformation decks.",
-    image: "https://picsum.photos/seed/alcon/800/600",
+    image: "/images/alcon_bg.png",
     span: "md:col-span-1 md:row-span-1"
   },
   {
@@ -69,7 +69,7 @@ const cases: CaseStudy[] = [
     industry: "Medical Equipment",
     title: "Elevating Every Presentation",
     description: "Professionalizing internal decks into high-impact sales and strategy tools.",
-    image: "https://picsum.photos/seed/distalmotion/800/600",
+    image: "/images/distalmotion_bg.png",
     span: "md:col-span-1 md:row-span-1"
   }
 ];
@@ -173,7 +173,7 @@ export default function PortfolioPage() {
             >
               <div className="aspect-video relative bg-slate-100">
                 <img 
-                  src={`https://picsum.photos/seed/${selectedCase.client.toLowerCase()}-slide/1200/675`} 
+                  src={selectedCase.image} 
                   alt={`${selectedCase.client} Slide`}
                   className="w-full h-full object-cover"
                 />

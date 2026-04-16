@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Button, buttonVariants } from './components/ui/button';
+import ScrollToTop from './components/ScrollToTop';
 
 import Home from './pages/Home';
 import SolutionsOverview from './pages/SolutionsOverview';
@@ -11,7 +12,10 @@ import OurOffer from './pages/OurOffer';
 import PortfolioPage from './pages/PortfolioPage';
 import About from './pages/About';
 import Blog from './pages/Blog';
+import BlogDetail from './pages/BlogDetail';
 import Contact from './pages/Contact';
+import Privacy from './pages/Privacy';
+import Terms from './pages/Terms';
 import Footer from './components/sections/Footer';
 
 const solutionsLinks = [
@@ -20,7 +24,7 @@ const solutionsLinks = [
   { name: 'Medical Learning & Training Materials', path: '/solutions/medical-learning' },
   { name: 'Internal Communication Documents', path: '/solutions/internal-communication' },
   { name: 'Congress and Conference Presentations', path: '/solutions/congress-presentations' },
-  { name: 'Investor Relations Teams', path: '/solutions/investor-relations' },
+  { name: 'Strategic and Financial Presentations', path: '/solutions/investor-relations' },
 ];
 
 function Navbar() {
@@ -48,7 +52,7 @@ function Navbar() {
   };
 
   const isSolutionsActive = location.pathname.startsWith('/solutions');
-  const showSolutionsDropdown = isSolutionsHovered || isSolutionsActive;
+  const showSolutionsDropdown = isSolutionsHovered;
 
   return (
     <nav className={`sticky top-0 z-50 w-full border-b transition-all duration-300 ${scrolled ? 'bg-background/95 shadow-sm border-border/40 backdrop-blur-md' : 'bg-background/80 border-transparent backdrop-blur-sm'}`}>
@@ -83,6 +87,7 @@ function Navbar() {
                         <Link
                           key={link.path}
                           to={link.path}
+                          onClick={() => setIsSolutionsHovered(false)}
                           className={`block rounded-lg px-4 py-3 text-sm transition-colors ${location.pathname === link.path ? 'bg-accent text-accent-foreground font-semibold' : 'text-popover-foreground hover:bg-accent hover:text-accent-foreground'}`}
                         >
                           {link.name}
@@ -100,8 +105,8 @@ function Navbar() {
               <Link to="/contact" className={`text-sm font-medium transition-colors ${isActive('/contact') ? 'text-primary' : 'text-foreground/80 hover:text-primary'}`}>Contact</Link>
             </div>
           </div>
-          <div className="hidden lg:block shrink-0 ml-4">
-            <Link to="/contact" className={buttonVariants({ className: "rounded-full px-6 font-medium" })}>
+          <div className="hidden lg:block shrink-0 ml-4 relative z-50">
+            <Link to="/contact" onClick={() => window.scrollTo(0,0)} className={buttonVariants({ variant: "default", className: "rounded-full px-6 font-medium cursor-pointer" })}>
               Book A Free Consultation
             </Link>
           </div>
@@ -143,7 +148,7 @@ function Navbar() {
               <Link to="/blog" className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-accent hover:text-accent-foreground">Blog</Link>
               <Link to="/contact" className="block rounded-md px-3 py-2 text-base font-medium text-foreground hover:bg-accent hover:text-accent-foreground">Contact</Link>
               <div className="pt-4 pb-2">
-                <Link to="/contact" className={buttonVariants({ className: "w-full rounded-full" })}>
+                <Link to="/contact" onClick={() => { setIsOpen(false); window.scrollTo(0,0); }} className={buttonVariants({ variant: "default", className: "w-full rounded-full cursor-pointer" })}>
                   Book A Free Consultation
                 </Link>
               </div>
@@ -170,6 +175,7 @@ function Layout({ children }: { children: React.ReactNode }) {
 export default function App() {
   return (
     <Router>
+      <ScrollToTop />
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
@@ -179,7 +185,10 @@ export default function App() {
           <Route path="/portfolio" element={<PortfolioPage />} />
           <Route path="/about" element={<About />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<BlogDetail />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/terms" element={<Terms />} />
         </Routes>
       </Layout>
     </Router>

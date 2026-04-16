@@ -4,7 +4,7 @@ import { CheckCircle2 } from 'lucide-react';
 export default function BrandCohesionBanner() {
   return (
     <section className="py-20 bg-emerald-600 text-white relative overflow-hidden">
-      <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/medical-abstract/1920/1080?blur=10')] opacity-10 bg-cover bg-center mix-blend-overlay" />
+      <div className="absolute inset-0 bg-[url('/images/premium_medical_abstract.png')] opacity-10 bg-cover bg-center mix-blend-overlay" />
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <motion.h2 

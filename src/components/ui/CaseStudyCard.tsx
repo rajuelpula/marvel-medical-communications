@@ -18,13 +18,14 @@ interface CaseStudyCardProps {
 
 export function CaseStudyCard({ item, index, onClick }: CaseStudyCardProps) {
   return (
-    <motion.div
+    <motion.button
+      type="button"
       layout
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.9 }}
       transition={{ duration: 0.5, delay: index * 0.05 }}
-      className={`group relative overflow-hidden rounded-3xl bg-slate-100 cursor-pointer ${item.span}`}
+      className={`group relative overflow-hidden rounded-3xl bg-slate-100 cursor-pointer block w-full text-left focus:outline-none focus:ring-4 focus:ring-emerald-500 focus:ring-offset-2 ${item.span}`}
       onClick={onClick}
     >
       <img 
@@ -47,11 +48,11 @@ export function CaseStudyCard({ item, index, onClick }: CaseStudyCardProps) {
             <span className="font-semibold text-white">{item.title}:</span> {item.description}
           </p>
           
-          <div className="flex items-center gap-2 text-emerald-400 font-medium text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">
+          <span className="flex items-center gap-2 text-emerald-400 font-medium text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100 group-focus:opacity-100">
             View Project <ArrowUpRight className="w-4 h-4" />
-          </div>
+          </span>
         </div>
       </div>
-    </motion.div>
+    </motion.button>
   );
 }

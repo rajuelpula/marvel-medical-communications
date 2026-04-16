@@ -66,6 +66,18 @@ const solutionsData: Record<string, any> = {
   }
 };
 
+const getSolutionImage = (id: string) => {
+  const map: Record<string, string> = {
+    'medical-affairs': '/images/pharmaceutical_bg.png',
+    'sales-marketing': '/images/loreal_bg.png',
+    'medical-learning': '/images/biotechnology_bg.png',
+    'internal-communication': '/images/galderma_bg.png',
+    'congress-presentations': '/images/blog_virtual_congress.png',
+    'investor-relations': '/images/accuray_bg.png'
+  };
+  return map[id] || '/images/premium_medical_abstract.png';
+};
+
 export default function SolutionDetail() {
   const { id } = useParams<{ id: string }>();
   
@@ -112,7 +124,7 @@ export default function SolutionDetail() {
               <div className="rounded-2xl border border-slate-200 bg-white shadow-2xl p-2 relative z-10 transform rotate-2 hover:rotate-0 transition-transform duration-500">
                 <div className="bg-slate-100 rounded-xl overflow-hidden aspect-video relative flex items-center justify-center">
                   <img 
-                    src={`https://picsum.photos/seed/${id}/800/450`} 
+                    src={getSolutionImage(id)} 
                     alt={data.title} 
                     className="w-full h-full object-cover opacity-80 mix-blend-multiply"
                   />

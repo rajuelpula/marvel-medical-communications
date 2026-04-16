@@ -40,7 +40,7 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold text-slate-900 mb-1">Call Us</h3>
-                  <a href="tel:+442081333251" className="text-slate-600 hover:text-emerald-600 transition-colors">+44-20-8133-3251</a>
+                  <a href="tel:+916304217036" className="text-slate-600 hover:text-emerald-600 transition-colors">+91 6304217036</a>
                 </div>
               </div>
 

@@ -21,7 +21,7 @@ export default function TeamFeature() {
             transition={{ duration: 0.7, ease: "easeOut" }}
             className="relative bg-slate-50 p-10 md:p-16 flex flex-col justify-center"
           >
-            <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/office-meeting/800/800')] opacity-5 bg-cover bg-center mix-blend-multiply" />
+            <div className="absolute inset-0 bg-[url('/images/premium_office_bg.png')] opacity-5 bg-cover bg-center mix-blend-multiply" />
             <div className="relative z-10">
               <h3 className="text-3xl font-serif font-bold text-slate-900 mb-4">Project Managers as Consultants</h3>
               <p className="text-lg text-slate-600 mb-8 leading-relaxed">
@@ -63,7 +63,7 @@ export default function TeamFeature() {
             transition={{ duration: 0.7, ease: "easeOut" }}
             className="relative bg-slate-900 text-white p-10 md:p-16 flex flex-col justify-center"
           >
-            <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/design-studio/800/800')] opacity-20 bg-cover bg-center mix-blend-overlay" />
+            <div className="absolute inset-0 bg-[url('/images/premium_office_bg.png')] opacity-20 bg-cover bg-center mix-blend-overlay" />
             <div className="relative z-10">
               <h3 className="text-3xl font-serif font-bold text-white mb-4">Specialized Designers</h3>
               <p className="text-lg text-slate-300 mb-8 leading-relaxed">

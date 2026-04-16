@@ -10,68 +10,75 @@ import ContactSection from '../components/sections/ContactSection';
 import { Button } from '../components/ui/button';
 
 // Extracted and placeholder content
-const allPosts: BlogPost[] = [
+export const allPosts: BlogPost[] = [
   {
     title: "The Art of Data Visualization in Oncology",
+    slug: "the-art-of-data-visualization-in-oncology",
     excerpt: "How to present complex Kaplan-Meier curves and clinical trial data without overwhelming your audience. Learn the key principles of visual hierarchy in oncology decks.",
     date: "Oct 24, 2025",
     readTime: "5 min read",
     category: "Design Trends",
-    image: "https://picsum.photos/seed/oncology-data/800/600",
+    image: "/images/blog_oncology_data.png",
     author: "By Marvel Medical Communications Editorial Team"
   },
   {
     title: "5 Ways to Simplify Clinical Trial Data",
+    slug: "5-ways-to-simplify-clinical-trial-data",
     excerpt: "Clinical trial results are often dense and difficult to parse. Discover five actionable strategies to streamline your data presentation for maximum impact.",
     date: "Oct 18, 2025",
     readTime: "4 min read",
     category: "Pharma Tips",
-    image: "https://picsum.photos/seed/clinical-trial/800/600",
+    image: "/images/blog_clinical_trial.png",
     author: "By Marvel Medical Communications Editorial Team"
   },
   {
     title: "The Future of Virtual Medical Congresses",
+    slug: "the-future-of-virtual-medical-congresses",
     excerpt: "As hybrid events become the norm, how can you ensure your presentation stands out? We explore the latest trends in virtual engagement and interactive slides.",
     date: "Oct 10, 2025",
     readTime: "6 min read",
     category: "Medical Affairs",
-    image: "https://picsum.photos/seed/virtual-congress/800/600",
+    image: "/images/blog_virtual_congress.png",
     author: "By Marvel Medical Communications Editorial Team"
   },
   {
     title: "Case Study: Revamping a Global Product Launch",
+    slug: "case-study-revamping-a-global-product-launch",
     excerpt: "See how we transformed a 150-slide dermatology product launch deck into a cohesive, engaging narrative that captivated global stakeholders.",
     date: "Sep 28, 2025",
     readTime: "7 min read",
     category: "Case Studies",
-    image: "https://picsum.photos/seed/product-launch/800/600",
+    image: "/images/biotechnology_bg.png",
     author: "By Marvel Medical Communications Editorial Team"
   },
   {
     title: "Designing for Accessibility in Healthcare",
+    slug: "designing-for-accessibility-in-healthcare",
     excerpt: "Ensuring your presentations are readable for color-blind audiences and meet accessibility standards is no longer optional. Here is your comprehensive guide.",
     date: "Sep 15, 2025",
     readTime: "5 min read",
     category: "Design Trends",
-    image: "https://picsum.photos/seed/accessibility-health/800/600",
+    image: "/images/premium_medical_abstract.png",
     author: "By Marvel Medical Communications Editorial Team"
   },
   {
     title: "Preparing Your Pitch Deck for Biotech Investors",
+    slug: "preparing-your-pitch-deck-for-biotech-investors",
     excerpt: "What life science investors actually want to see in your presentation. Avoid common pitfalls and focus on the metrics that drive funding decisions.",
     date: "Sep 02, 2025",
     readTime: "8 min read",
     category: "Pharma Tips",
-    image: "https://picsum.photos/seed/biotech-investor/800/600",
+    image: "/images/accuray_bg.png",
     author: "By Marvel Medical Communications Editorial Team"
   },
   {
     title: "Translating Mechanism of Action (MoA) into Animation",
+    slug: "translating-mechanism-of-action-moa-into-animation",
     excerpt: "A step-by-step guide on how we turn complex biological processes into engaging 3D animations that educate and inspire.",
     date: "Aug 20, 2025",
     readTime: "6 min read",
     category: "Case Studies",
-    image: "https://picsum.photos/seed/moa-animation/800/600",
+    image: "/images/pharmaceutical_bg.png",
     author: "By Marvel Medical Communications Editorial Team"
   }
 ];
@@ -174,49 +181,51 @@ export default function Blog() {
       {activeCategory === "All Articles" && searchQuery === "" && (
         <section className="py-12 bg-slate-50">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="group relative bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-xl hover:border-emerald-200 transition-all duration-500 flex flex-col lg:flex-row cursor-pointer"
-            >
-              {/* Image Container with Shimmer */}
-              <div className="relative w-full lg:w-3/5 h-64 lg:h-auto overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] z-10"></div>
-                <img 
-                  src={featuredPost.image} 
-                  alt={featuredPost.title} 
-                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  referrerPolicy="no-referrer"
-                />
-              </div>
-              
-              {/* Content */}
-              <div className="w-full lg:w-2/5 p-8 lg:p-12 flex flex-col justify-center">
-                <div className="mb-4">
-                  <span className="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">
-                    Featured Post • {featuredPost.category}
-                  </span>
+            <Link to={`/blog/${featuredPost.slug}`} className="block focus:outline-none focus:ring-2 focus:ring-emerald-500 rounded-3xl">
+              <motion.div 
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="group relative bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-xl hover:border-emerald-200 transition-all duration-500 flex flex-col lg:flex-row cursor-pointer"
+              >
+                {/* Image Container with Shimmer */}
+                <div className="relative w-full lg:w-3/5 h-64 lg:h-auto overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] z-10"></div>
+                  <img 
+                    src={featuredPost.image} 
+                    alt={featuredPost.title} 
+                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    referrerPolicy="no-referrer"
+                  />
                 </div>
-                <div className="text-sm text-slate-500 mb-3 font-medium flex items-center gap-2">
-                  <span>{featuredPost.date}</span>
-                  <span>•</span>
-                  <span>{featuredPost.readTime}</span>
+                
+                {/* Content */}
+                <div className="w-full lg:w-2/5 p-8 lg:p-12 flex flex-col justify-center">
+                  <div className="mb-4">
+                    <span className="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider">
+                      Featured Post • {featuredPost.category}
+                    </span>
+                  </div>
+                  <div className="text-sm text-slate-500 mb-3 font-medium flex items-center gap-2">
+                    <span>{featuredPost.date}</span>
+                    <span>•</span>
+                    <span>{featuredPost.readTime}</span>
+                  </div>
+                  <h2 className="text-3xl font-serif font-bold text-slate-900 mb-4 group-hover:text-emerald-600 transition-colors leading-tight">
+                    {featuredPost.title}
+                  </h2>
+                  <p className="text-slate-600 text-lg leading-relaxed mb-8">
+                    {featuredPost.excerpt}
+                  </p>
+                  <div className="flex items-center justify-between mt-auto">
+                    <span className="text-sm font-medium text-slate-500">{featuredPost.author}</span>
+                    <span className="flex items-center text-emerald-600 font-medium group-hover:translate-x-1 transition-transform">
+                      Read More <ArrowRight className="ml-2 w-4 h-4" />
+                    </span>
+                  </div>
                 </div>
-                <h2 className="text-3xl font-serif font-bold text-slate-900 mb-4 group-hover:text-emerald-600 transition-colors leading-tight">
-                  {featuredPost.title}
-                </h2>
-                <p className="text-slate-600 text-lg leading-relaxed mb-8">
-                  {featuredPost.excerpt}
-                </p>
-                <div className="flex items-center justify-between mt-auto">
-                  <span className="text-sm font-medium text-slate-500">{featuredPost.author}</span>
-                  <span className="flex items-center text-emerald-600 font-medium group-hover:translate-x-1 transition-transform">
-                    Read More <ArrowRight className="ml-2 w-4 h-4" />
-                  </span>
-                </div>
-              </div>
-            </motion.div>
+              </motion.div>
+            </Link>
           </div>
         </section>
       )}
